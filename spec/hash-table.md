@@ -51,7 +51,7 @@ Specifically, `STEP = 32`.
 
 ### Legacy scheme
 
-The initial capcity before `scroll-dev-0215` is not multiplied with the domain mark (`2^64`) so they would get different hash results in *var-len* mode. If we wish
+The initial capacity before `scroll-dev-0215` is not multiplied with the domain mark (`2^64`) so they would get different hash results in *var-len* mode. If we wish
 to apply the code work under the legacy schema, use `legacy` feature
 
 ### Head flag
